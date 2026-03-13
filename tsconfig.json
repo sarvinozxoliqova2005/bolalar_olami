@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "app/hook/GetUse.jsx", "app/components/Footer.jsx", "app/components/Header.jsx", "app/gazeta/page.jsx", "app/login/page.jsx", "app/yulduzliTun/page.jsx", "app/page.jsx", "app/not-found.jsx", "app/loading.jsx", "app/admin/page.jsx", "app/admin/portfolio/page.jsx", "app/admin/sozlamalar/page.jsx", "app/admin/ijodkor/page.jsx", "app/register/page.jsx"  ],
   "exclude": ["node_modules"]
 }
